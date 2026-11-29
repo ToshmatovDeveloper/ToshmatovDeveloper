@@ -2,11 +2,9 @@
   <img src="./assets/banner.svg" alt="Iqbol Toshmatov — C# / .NET + AI agents" />
 </p>
 
-<h1 align="center">Iqbol Toshmatov</h1>
-
 <p align="center">
-  <b>C# / .NET engineer.</b> I build backend platforms and the agent workflows around them.<br/>
-  APIs, PostgreSQL and Docker first. Then agent connections, tool use and GitHub integration.
+  <b>Backend engineer for .NET and AI agents.</b><br/>
+  I ship clean APIs on PostgreSQL and Docker, then wire in agents, tooling and GitHub automation.
 </p>
 
 <p align="center">
